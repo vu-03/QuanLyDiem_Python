@@ -43,4 +43,4 @@ Sinh viên đạt kết quả cao nhất: SV03 - Le Chi
 ## Tác giả
 - Họ tên: Bùi Anh Vũ
 - Mã sinh viên: 2400907
-- Lớp: TEN-LOP-CUA-BAN
+- Lớp: LOP-THAT
